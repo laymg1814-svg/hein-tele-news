@@ -117,6 +117,7 @@ CHANNELS = [
     "kothetjournalist9000",
     "hminewai",
     "snowqueen023"
+    "Gyarnuu_news"
 ]
 
 RSS_URLS = [
